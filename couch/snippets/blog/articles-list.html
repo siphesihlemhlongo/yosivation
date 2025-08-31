@@ -1,0 +1,127 @@
+<!-- Page Blog Start -->
+    <div class="page-blog">
+        <div class="container">
+            <div class="row">
+                <cms:pages masterpage='blog.php'>
+                <div class="col-lg-4 col-md-6">
+                    <!-- Post Item Start -->
+                    <div class="post-item wow fadeInUp">
+                        <!-- Post Featured Image Start-->
+                        <div class="post-featured-image">
+                            <a data-cursor-text="View" href="<cms:show k_page_link />">
+                                <figure class="image-anime">
+                                    <img alt="" src="<cms:show article_image />" />
+                                </figure>
+                            </a>
+                        </div>
+                        <!-- Post Featured Image End -->
+                        <!-- post Item Content Start -->
+                        <div class="post-item-content">
+                            <!-- post Item Body Start -->
+                            <div class="post-item-body">
+                                <h2><a href="<cms:show k_page_link />"><cms:show k_page_title /></a></h2>
+                            </div>
+                            <!-- Post Item Body End-->
+                            <!-- Post Item Button Start-->
+                            <div class="post-item-btn">
+                                <a class="post-btn" href="<cms:show k_page_link />"><i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                            <!-- Post Item Button End-->
+                        </div>
+                        <!-- post Item Content End -->
+                    </div>
+                    <!-- Post Item End -->
+                </div>
+                </cms:pages>
+                <div class="col-lg-12">
+                    <!-- Page Pagination Start -->
+                    <div class="page-pagination wow fadeInUp" data-wow-delay="1.2s">
+                        <ul class="pagination">
+                            <li><a href="blog.html"><i class="fa-solid fa-angle-left"></i></a></li>
+                            <li class="active"><a href="blog.html">1</a></li>
+                            <li><a href="blog.html">2</a></li>
+                            <li><a href="blog.html">3</a></li>
+                            <li><a href="blog.html"><i class="fa-solid fa-angle-right"></i></a></li>
+                        </ul>
+                    </div>
+                    <!-- Page Pagination End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Blog End -->
+
+
+<cms:ignore>
+<!-- Page Blog Start -->
+    <div class="page-blog">
+        <div class="container">
+            <cms:if k_is_home >
+                <h4 class='mb-2'>Tags:</h2>
+                <!-- Post Tags Start -->
+                <div class="post-tags wow fadeInUp mb-4" data-wow-delay="0.5s">
+            
+                    <span class="tag-links mt-8">
+                        <cms:folders masterpage='blog.php' >
+                        <a href="<cms:show k_folder_link />"><cms:show k_folder_title /></a>                        
+                        </cms:folders>
+                    </span>
+                </div>
+                <!-- Post Tags End -->
+            </cms:if>
+
+            <div class="row">
+                <cms:pages masterpage='blog.php' folder=k_folder_name >
+                <div class="col-lg-4 col-md-6">
+                    <!-- Post Item Start -->
+                    <div class="post-item wow fadeInUp">
+                        <!-- Post Featured Image Start -->
+                        <div class="post-featured-image">
+                            <figure>
+                                <a href="<cms:show k_page_link />" class="image-anime" data-cursor-text="View">
+                                    <img src="<cms:show article_image />" alt="">
+                                </a>
+                            </figure>
+
+                            <div class="post-btn">
+                                <a href="<cms:show k_page_link />"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIHZpZXdCb3g9IjAgMCAyNSAyNSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE2LjczMSA5Ljk3NDU1TDguMTIzOTYgMTguNTgxNUw2LjcwOTk2IDE3LjE2NzVMMTUuMzE2IDguNTYwNTVINy43MzA5NlY2LjU2MDU1SDE4LjczMVYxNy41NjA1SDE2LjczMVY5Ljk3NDU1WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==" alt=""></a>
+                            </div>
+                        </div>
+                        <!-- Post Featured Image End -->
+
+                        <!-- Post Item Content Start -->
+                        <div class="post-item-content">
+                            <h2><a href="<cms:show k_page_link />"><cms:show k_page_title /></a></h2>
+                            <strong class="wow fadeInUp">
+                                <cms:date k_page_date format="d M Y" />
+                            </strong>
+                            <p>
+                                <cms:excerpt count='100' truncate_chars='1'>
+                                <cms:show content />
+                                </cms:excerpt>
+                            </p>
+                        </div>
+                        <!-- Post Item Content End -->
+                    </div>
+                    <!-- Post Item End -->
+                </div>
+                </cms:pages>
+
+                <div class="col-lg-12">
+                    <!-- Page Pagination Start -->
+                    <div class="page-pagination wow fadeInUp" data-wow-delay="1.2s">
+                        <ul class="pagination">
+                            <li><a href="."><i class="fa-solid fa-arrow-left-long"></i></a></li>
+                            <li class="active"><a href=".">1</a></li>
+                            <li><a href=".">2</a></li>
+                            <li><a href=".">3</a></li>
+                            <li><a href="."><i class="fa-solid fa-arrow-right-long"></i></a></li>
+                        </ul>
+                    </div>
+                    <!-- Page Pagination End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Blog End -->
+     </cms:ignore>
